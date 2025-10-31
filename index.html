@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>❤️ Sana Özel ❤️</title>
+    <!-- Google Font - Dancing Script -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CryptoJS for AES Encryption -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Sağ tık ve seçim engelleme */
+        body {
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+        
+        /* Görüntüleri sürüklenemeyen yap */
+        img {
+            pointer-events: none;
+            -webkit-user-drag: none;
+            -khtml-user-drag: none;
+            -moz-user-drag: none;
+            -o-user-drag: none;
+            user-drag: none;
+        }
+        
+        /* Ekran görüntüsü üzerine overlay */
+        img::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div id="date-time">2025-10-31 20:20:06 UTC</div>
+    <div id="user-info">@Amedgoat66</div>
+    
+    <!-- Müzik Kontrol Paneli -->
+    <div id="musicControl">
+        <button id="playPauseBtn" onclick="toggleMusic()">
+            <span id="musicIcon">🎵</span>
+        </button>
+        <div id="musicInfo">Romantical</div>
+    </div>
+    
+    <!-- Arka Plan Müziği -->
+    <audio id="bgMusic" loop>
+        <source src="assets/songs/romantical.mp3" type="audio/mpeg">
+    </audio>
+    
+    <div id="background-container"></div>    <div id="passwordScreen">
+        <div class="password-box">
+            <h2 class="password-title">🔒 Özel Sayfa</h2>
+            <p class="password-subtitle">Devam etmek için parolayı girin</p>
+            <input type="password" id="passwordInput" class="password-input" placeholder="Parola">
+            <button class="btn-password" onclick="checkPassword()">Giriş</button>
+            <p id="errorMessage" class="error-message"></p>
+        </div>
+    </div>
+
+    <div id="questionContainer">
+        <div class="question-box">
+            <div class="question">Beni affettin mi?</div>
+            <div class="buttons">
+                <button class="btn btn-yes" onclick="showContent()">Evet</button>
+                <button class="btn btn-no" onclick="moveButton(this)">Hayır</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="mainContent">
+        <div class="section">
+            <h1>Sana Söylemek İstediklerim...</h1>
+            <p>Birtanemmm, özür dilerimmm... Seni üzdüğüm için çok pişmanımm.</p>
+        </div>
+
+        <div class="photo-container">
+            <img src="assets/images/photo1.jpg" alt="Park anısı" class="photo">
+        </div>
+
+        <div class="section">
+            <div class="message">
+                O güzel dişlerinnn <span id="vampireMouth"></span> ve gülüşünü çok özledimmm...
+            </div>
+            <p>Seninle geçirdiğim her an benim iççin  çok değerliii...</p>
+        </div>
+
+        <div class="photo-container">
+            <img src="assets/images/photo2.jpg" alt="Pastane anısı" class="photo">
+        </div>
+
+        <div class="section">
+            <div class="message">Seni çok özledimmm...</div>
+            <p>Sen benim en değerlimmm ve en güvendiğimsinnnn...</p>
+        </div>
+
+        <div class="photo-container">
+            <img src="assets/images/photo3.jpg" alt="Peluş anısı" class="photo">
+        </div>
+
+        <div class="section">
+            <div class="message">Sen benim her şeyimsinnn...</div>
+            <p>Seni mutlu etmek için elimden gelenin fazlasınııı   yaparımmm...</p>
+        </div>
+
+        <div class="photo-container">
+            <img src="assets/images/photo4.jpg" alt="Çocukluk anısı" class="photo">
+        </div>
+
+        <div class="section">
+            <div class="message">Minik Yarenimmm...</div>
+            <p>Küçükken tanışsaydık bu minik Yarenimin  büyük kalbine tekrardan aşık olurdumdummm...</p>
+        </div>
+
+        <div class="section">
+            <div class="final-message">
+                Unutma, senin kendinde sevmediğin her şeye ben aşığımmmmmmmmm... ❤️
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
